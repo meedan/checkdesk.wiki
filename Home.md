@@ -21,4 +21,6 @@ Checkdesk is built on [Drupal 7](https://drupal.org/).
 ## Configuration management
 ## Data model
 ## Theme development
+## Angular user interface
+## Web service interface
 ## How to contribute
