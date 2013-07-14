@@ -8,6 +8,7 @@ Checkdesk is built on [Drupal 7](https://drupal.org/).
 # Deployment
 ## Server configuration
 ## Installation
+## Multisite support
 ## Media embedding
 ## Social Web integration
 ## Email notifications
