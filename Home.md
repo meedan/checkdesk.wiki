@@ -1,6 +1,23 @@
-Welcome to Checkdesk, a platform for citizen media verification.
+Welcome to Checkdesk, a multilingual platform for citizen media verification.
 
-On these pages, you will find developer information on how to install and hack Checkdesk.
+On these pages, you will find information on how to deploy and hack Checkdesk.
 
 # Overview
 Checkdesk is built on [Drupal 7](https://drupal.org/). 
+
+# Deployment
+## Server configuration
+## Installation
+## Media embedding
+## Social Web integration
+## Email notifications
+## Analytics
+## Caching
+## Multilingual support
+
+# Development
+## Code organization
+## Configuration management
+## Data model
+## Theme development
+## How to contribute
