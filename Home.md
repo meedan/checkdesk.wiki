@@ -5,7 +5,7 @@ On these pages, you will find information on how to deploy and hack Checkdesk.
 # User's Manual
 This needs a separate outline for administrators of a Checkdesk instance.
 
-# Overview
+# Developer's Manual
 Checkdesk is built on [Drupal 7](https://drupal.org/). 
 
 # Deployment
