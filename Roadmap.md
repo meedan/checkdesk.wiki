@@ -1,5 +1,5 @@
 # Short-term roadmap (3 months)
-* Navigation/search
+* Navigation/search - _in progress_
 * Social media integration
 * Mobile-friendly access
 * Report de-duplication/merging
