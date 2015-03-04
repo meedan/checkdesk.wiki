@@ -2,10 +2,10 @@ Welcome to Checkdesk, a multilingual platform for citizen media verification.
 
 On these pages, you will find information on how to use, deploy and hack Checkdesk.
 
-[User's manual]
+[User's manual](UsersManual)
 
-[Roadmap]
+[Roadmap](Roadmap)
 
-[Deployment]
+[Deployment](Deployment)
 
-[Development]
+[Development](Development)
