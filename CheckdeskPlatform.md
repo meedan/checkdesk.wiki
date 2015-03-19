@@ -1,5 +1,3 @@
-# Checkdesk Platform
-
 ## Main features
 - multi-tenant, self-service
 - cross-tenant view of report verification activity
