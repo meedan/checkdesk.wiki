@@ -15,7 +15,7 @@
 * Localization framework
 
 # Long-term roadmap (1-2 years)
-* [Self-service platform](CheckdeskPlatform) - à la Medium.com
+* [Self-service platform](Checkdesk-Platform) - à la Medium.com
 * Engagement analytics - find active users, reports
 * Remuneration framework - share the revenue
 
