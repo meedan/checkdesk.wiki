@@ -1,4 +1,4 @@
-# Application model
+## Application model
 Checkdesk allows *citizen journalists* to submit social media links for *verification*. The purpose of verification is to check the veracity of the information presented by the media item. On Checkdesk, verification is a social activity that is carried out by the users. 
 
 A new media link becomes a *report* around which the verification activity is conducted. A *professional journalist* is notified of the submission of a new report, and upon review, can decide to publish it in an *update* to one of the running *stories* on the site. 
