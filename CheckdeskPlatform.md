@@ -2,7 +2,6 @@
 - multi-tenant, self-service
 - cross-tenant view of report verification activity
 - task-oriented "netizen" platform (including reputation system)
-- decentralized secure database?
 
 ## Software architecture guidelines
 - extend or reimplement micro-tasking system e.g. [PyBossa](http://pybossa.com/)
