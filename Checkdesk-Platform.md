@@ -6,7 +6,7 @@
 
 ## Software architecture guidelines
 - extend or reimplement micro-tasking system e.g. [PyBossa](http://pybossa.com/)
-- use [microservice architecture](http://martinfowler.com/articles/microservices.html) instead of monolothic Drupal
+- use [microservice architecture](http://martinfowler.com/articles/microservices.html) instead of monolithic Drupal
 - use 3rd party services unless integration effort + running cost > maintenance savings
 
 ## Main components
