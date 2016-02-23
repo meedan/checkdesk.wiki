@@ -1,27 +1,11 @@
-# Short-term roadmap (3 months)
-* Navigation/search - _in progress_
-* Social media integration
-* Mobile-friendly access
-* Report de-duplication/merging
-* Better composition tools
-* Support and feedback tools
+We are working on redefining the roadmap based on partner feedback, our evolving vision of the product, new prospective use cases, etc.
 
-# Medium-term roadmap (6 months-1 year)
-* Layouting engine
-* Collaborative translation
-* Collaborative story-making
-* Media discovery/curation
-* API access
-* Localization framework
-
-# Long-term roadmap (1-2 years)
-* [Self-service platform](Checkdesk-Platform) - à la Medium.com
-* Engagement analytics - find active users, reports
-* Remuneration framework - share the revenue
-
-# Speculative/unscheduled features
-* Customizable verification statuses
-* Decentralized secure database
-* Media source ranking
-* Generalized collaboration
-* Integration with larger investigative workflows
+* Sources: annotating media sources like we annotate media items
+* Workbench: notebook-style interface for individual media items (and possibly sources)
+* Bot interface: Slack, Twitter, etc., through Hubot or similar
+* Card builder: integrate https://memebuster.checkdesk.org/
+* Multitenancy
+* Browser extension: to submit reports
+* Archive media: using 3rd party services such as Video Vault, Archive.is, Perma.cc, etc.
+* Round-trip localization: using Transifex or (better) Pootle
+* Elasticsearch instead of core Drupal indexing
